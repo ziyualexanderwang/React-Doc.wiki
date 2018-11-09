@@ -7,3 +7,5 @@ https://philipwalton.com/articles/idle-until-urgent/
 https://3perf.com/talks/web-perf-101/
 
 https://developers.google.com/web/updates/2018/07/page-lifecycle-api#the-unload-event
+
+commonjs(nodejs) export vs es6 module export http://2ality.com/2015/07/es6-module-exports.html
