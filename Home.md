@@ -11,3 +11,5 @@ https://developers.google.com/web/updates/2018/07/page-lifecycle-api#the-unload-
 commonjs(nodejs) export vs es6 module export http://2ality.com/2015/07/es6-module-exports.html http://2ality.com/2014/09/es6-modules-final.html
 
 https://web.dev/
+
+https://www.filamentgroup.com/lab/inlining-cache.html?utm_source=CSS-Weekly&utm_campaign=Issue-340&utm_medium=email
