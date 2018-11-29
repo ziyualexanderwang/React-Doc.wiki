@@ -13,3 +13,5 @@ commonjs(nodejs) export vs es6 module export http://2ality.com/2015/07/es6-modul
 https://web.dev/
 
 https://www.filamentgroup.com/lab/inlining-cache.html?utm_source=CSS-Weekly&utm_campaign=Issue-340&utm_medium=email
+
+https://shkspr.mobi/blog/2018/11/major-sites-running-unauthenticated-javascript-on-their-payment-pages/
