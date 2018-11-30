@@ -15,3 +15,5 @@ https://web.dev/
 https://www.filamentgroup.com/lab/inlining-cache.html?utm_source=CSS-Weekly&utm_campaign=Issue-340&utm_medium=email
 
 https://shkspr.mobi/blog/2018/11/major-sites-running-unauthenticated-javascript-on-their-payment-pages/
+
+https://dzone.com/articles/naming-conventions-from-uncle-bobs-clean-code-phil
