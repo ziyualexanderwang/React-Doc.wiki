@@ -17,3 +17,5 @@ https://www.filamentgroup.com/lab/inlining-cache.html?utm_source=CSS-Weekly&utm_
 https://shkspr.mobi/blog/2018/11/major-sites-running-unauthenticated-javascript-on-their-payment-pages/
 
 https://dzone.com/articles/naming-conventions-from-uncle-bobs-clean-code-phil
+
+https://www.smashingmagazine.com/2018/10/smart-bundling-legacy-code-browsers/
