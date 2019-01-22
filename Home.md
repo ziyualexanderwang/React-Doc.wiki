@@ -19,3 +19,5 @@ https://shkspr.mobi/blog/2018/11/major-sites-running-unauthenticated-javascript-
 https://dzone.com/articles/naming-conventions-from-uncle-bobs-clean-code-phil
 
 https://www.smashingmagazine.com/2018/10/smart-bundling-legacy-code-browsers/
+
+https://blog.logrocket.com/new-horizons-in-css-houdini-and-the-paint-api-8b307cf387bb
