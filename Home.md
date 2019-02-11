@@ -23,3 +23,5 @@ https://dzone.com/articles/naming-conventions-from-uncle-bobs-clean-code-phil
 https://www.smashingmagazine.com/2018/10/smart-bundling-legacy-code-browsers/
 
 https://blog.logrocket.com/new-horizons-in-css-houdini-and-the-paint-api-8b307cf387bb
+
+https://stackoverflow.com/questions/1495791/is-it-better-to-use-the-link-tag-or-the-style-tag-to-import-css
